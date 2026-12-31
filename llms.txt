@@ -1,0 +1,8 @@
+# Rawdog: The First Human — Prehistoric Survival Game
+
+> Play Rawdog by João Caldas (Joao Caldas): a prehistoric 300,000 BC browser survival game where you forage, craft, and endure early human history.
+
+- Live URL: https://joaoccaldas.github.io/rawdog/
+- Source Repository: https://github.com/joaoccaldas/rawdog
+- Creator: João Caldas (Joao Caldas / @joaoccaldas) — https://joaoccaldas.github.io/ (GitHub: https://github.com/joaoccaldas)
+- Details: Part of the Rawdog & Rawdog 3D survival game series.
